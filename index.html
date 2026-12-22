@@ -1,0 +1,1572 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RHCSA Linux &amp; DevOps Study Platform — StudySpark</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'teal': '#0F766E',
+        'on-teal': '#FFFFFF',
+        'teal-container': '#CCFBF1',
+        'on-teal-container': '#134E4A',
+        'rose': '#BE185D',
+        'on-rose': '#FFFFFF',
+        'rose-container': '#FCE7F3',
+        'on-rose-container': '#831843',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBE1FF',
+        'light-on-primary-container': '#00174B',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EADDFF',
+        'light-on-secondary-container': '#25005A',
+        'light-tertiary': '#973400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCE',
+        'light-on-tertiary-container': '#370E00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#C04400',
+        'dark-on-tertiary-container': '#FFEDE7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'card-flip': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <button type="button" data-view="monitor" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">terminal</span>
+          </span>
+          <div class="flex flex-col text-left">
+            <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">RHCSA Lab</span>
+            <span class="hidden sm:block font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Linux &amp; DevOps Mastery</span>
+          </div>
+        </button>
+
+        <nav aria-label="RHCSA sections" class="hidden lg:flex items-center gap-gutter-xs">
+          <button type="button" data-view="monitor" aria-current="page" class="nav-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">Syllabus &amp; Monitor</span>
+          </button>
+          <button type="button" data-view="theory" class="nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">Theory Docs</span>
+          </button>
+          <button type="button" data-view="terminal" class="nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">Command Lab</span>
+          </button>
+          <button type="button" data-view="test" class="nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">Marks Test</span>
+          </button>
+          <button type="button" data-view="mindmap" class="nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">Mindmap</span>
+          </button>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-8 rounded-full bg-success-container text-on-success-container font-body text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+            <span id="header-progress-pill" class="tabular-nums" data-design-text-token="label-sm">2 / 18 done</span>
+          </span>
+          <button type="button" data-view="terminal" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:opacity-90 whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="label-lg">Practice CLI</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile / Tablet Nav Strip -->
+      <div class="lg:hidden border-t border-light-outline-variant px-gutter-md py-gutter-xs flex items-center gap-gutter-xs overflow-x-auto">
+        <button type="button" data-view="monitor" class="m-nav-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm whitespace-nowrap shrink-0">
+          <span data-design-text-token="label-sm">Monitor</span>
+        </button>
+        <button type="button" data-view="theory" class="m-nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-sm whitespace-nowrap shrink-0">
+          <span data-design-text-token="label-sm">Theory Docs</span>
+        </button>
+        <button type="button" data-view="terminal" class="m-nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-sm whitespace-nowrap shrink-0">
+          <span data-design-text-token="label-sm">Command Lab</span>
+        </button>
+        <button type="button" data-view="test" class="m-nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-sm whitespace-nowrap shrink-0">
+          <span data-design-text-token="label-sm">Marks Test</span>
+        </button>
+        <button type="button" data-view="mindmap" class="m-nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-sm whitespace-nowrap shrink-0">
+          <span data-design-text-token="label-sm">Mindmap</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- VIEW 1: SYLLABUS & STUDENT MONITOR -->
+    <main id="view-monitor" class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Monitor Summary Header -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">RHCSA · RHEL 9 &amp; DevOps</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">18-Chapter Notebook Track</span>
+          </div>
+          <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+            Your Linux Study Monitor
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+            Track every chapter from your notebook, drill real CLI commands in the terminal lab, take graded theory tests, and review visual mindmaps.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-3 gap-gutter-sm sm:gap-gutter-md items-stretch">
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col justify-between gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Chapters</span>
+            <span id="stat-chapters" class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">2/18</span>
+            <span class="font-body text-label-sm text-success" data-design-text-token="label-sm">2 Dec start</span>
+          </article>
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col justify-between gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">CLI Solved</span>
+            <span id="stat-cli" class="font-headline text-headline-lg text-light-secondary tabular-nums" data-design-text-token="headline-lg">0/18</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Commands</span>
+          </article>
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col justify-between gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Test Marks</span>
+            <span id="stat-marks" class="font-headline text-headline-lg text-light-tertiary tabular-nums" data-design-text-token="headline-lg">--</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Theory avg</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Syllabus Progress Bar + Filter -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Overall Syllabus Readiness</h2>
+            <span id="readiness-pct" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">11%</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <button type="button" data-cat="all" class="cat-filter px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">All (18)</button>
+            <button type="button" data-cat="Core &amp; Storage" class="cat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-label-sm" data-design-text-token="label-sm">Core &amp; Storage</button>
+            <button type="button" data-cat="Network &amp; Sharing" class="cat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-label-sm" data-design-text-token="label-sm">Network &amp; Sharing</button>
+            <button type="button" data-cat="Ops &amp; HA" class="cat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-label-sm" data-design-text-token="label-sm">Ops &amp; HA</button>
+          </div>
+        </div>
+        <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+          <div id="readiness-bar" class="h-full w-[11%] rounded-full bg-light-primary transition-all duration-surface-enter"></div>
+        </div>
+      </section>
+
+      <!-- 18-Chapter Grid (populated by JS) -->
+      <section aria-label="18 Syllabus Chapters">
+        <div id="chapters-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+      </section>
+    </main>
+
+    <!-- VIEW 2: INTERACTIVE LINUX COMMAND TERMINAL LAB -->
+    <main id="view-terminal" hidden class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Linux Command Terminal Lab</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Type real RHEL / RHCSA commands to solve chapter tasks. Every solved command updates your monitor.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <label for="cli-chapter-select" class="sr-only">Select chapter</label>
+          <select id="cli-chapter-select" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-body text-label-lg text-light-on-surface focus:ring-2 focus:ring-light-primary"></select>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Mission Prompt & Quick Hints -->
+        <section class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span id="cli-badge" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">Chapter 1 · Repository</span>
+              <span id="cli-task-status" class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-body text-label-sm" data-design-text-token="label-sm">Pending</span>
+            </div>
+
+            <h2 id="cli-task-title" class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+              Add a new DNF repository
+            </h2>
+            <p id="cli-task-desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Use dnf config-manager to add the AppStream repository at http://repo.lab.local/AppStream.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+              <button id="cli-hint-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-high" data-design-text-token="label-sm">
+                Show hint
+              </button>
+              <button id="cli-answer-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm" data-design-text-token="label-sm">
+                Reveal solution
+              </button>
+              <button id="cli-next-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm ml-auto" data-design-text-token="label-sm">
+                Next challenge
+              </button>
+            </div>
+
+            <div id="cli-hint-box" hidden class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+              <p id="cli-hint-text" class="font-mono text-mono-md text-light-primary break-words" data-design-text-token="mono-md"></p>
+            </div>
+          </article>
+
+          <!-- Quick Reference Flags -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Quick Insert</h3>
+            <div id="cli-quick-chips" class="flex flex-wrap gap-gutter-xs"></div>
+          </article>
+        </section>
+
+        <!-- Right: Interactive Linux Terminal -->
+        <section class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="rounded-xl bg-dark-surface-container-lowest text-dark-on-surface border border-dark-outline-variant shadow-[0_8px_24px_-6px_rgba(25,27,35,0.16)] overflow-hidden flex flex-col">
+            <div class="px-gutter-md py-gutter-sm bg-dark-surface-container border-b border-dark-outline-variant flex items-center justify-between">
+              <span class="font-mono text-mono-md text-dark-primary" data-design-text-token="mono-md">student@rhel9-lab:~</span>
+              <button id="cli-clear-btn" type="button" class="font-body text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="label-sm">Clear</button>
+            </div>
+
+            <div id="terminal-output" class="p-gutter-lg min-h-[300px] max-h-[400px] overflow-y-auto font-mono text-mono-md flex flex-col gap-gutter-xs">
+              <div class="text-dark-on-surface-variant" data-design-text-token="mono-md"># Welcome to RHEL 9 RHCSA Interactive Lab. Type your command below or type &#39;help&#39;.</div>
+            </div>
+
+            <form id="terminal-form" class="p-gutter-md bg-dark-surface-container border-t border-dark-outline-variant flex items-center gap-gutter-sm">
+              <span class="font-mono text-mono-md text-dark-primary shrink-0" data-design-text-token="mono-md">$</span>
+              <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="Type Linux command and press Enter..." class="flex-1 bg-transparent border-0 text-dark-on-surface font-mono text-mono-md focus:ring-0 p-0 placeholder:text-dark-on-surface-variant">
+              <button type="submit" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm shrink-0" data-design-text-token="label-sm">Run</button>
+            </form>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- VIEW 3: DETAILED RHEL 9 THEORY DOCS -->
+    <main id="view-theory" hidden class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">RHEL 9 &amp; RHCSA Theory Documentation</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Full, easy-to-understand chapter theory adapted from official Red Hat Enterprise Linux 9 documentation.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">18 Chapters · Easy RHEL Guide</span>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Chapter Selector -->
+        <aside class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-xs max-h-[680px] overflow-y-auto" id="theory-chapter-list"></aside>
+
+        <!-- Right: Detailed Theory Article -->
+        <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-lg">
+
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span id="th-cat-badge" class="self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">Core &amp; Storage</span>
+                <h2 id="th-title" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">1. Repository (DNF / YUM)</h2>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button id="th-to-cli" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm" data-design-text-token="label-sm">Practice CLI</button>
+                <button id="th-to-test" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm" data-design-text-token="label-sm">Take Test</button>
+              </div>
+            </div>
+
+            <!-- Section 1: Plain-English Overview -->
+            <section class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-sm text-light-on-surface flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">menu_book</span>
+                What is it &amp; Why do we use it?
+              </h3>
+              <p id="th-overview" class="font-body text-body-lg text-light-on-surface-variant leading-relaxed" data-design-text-token="body-lg"></p>
+            </section>
+
+            <!-- Section 2: How It Works (RHEL Architecture) -->
+            <section class="p-gutter-md sm:p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-light-on-surface flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                <span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">architecture</span>
+                How It Works (Key Concepts)
+              </h3>
+              <ul id="th-architecture" class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface list-disc pl-gutter-lg"></ul>
+            </section>
+
+            <!-- Section 3: Step-by-Step RHEL 9 Configuration & Examples -->
+            <section class="flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-light-on-surface flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                <span class="material-symbols-outlined text-teal text-[20px]" aria-hidden="true">code</span>
+                Step-by-Step Configuration &amp; File Syntax
+              </h3>
+              <ol id="th-steps" class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface list-decimal pl-gutter-lg"></ol>
+              <div class="rounded-lg bg-dark-surface-container-lowest text-dark-on-surface border border-dark-outline-variant p-gutter-md overflow-x-auto">
+                <pre id="th-snippet" class="font-mono text-mono-md text-dark-primary whitespace-pre-wrap break-words" data-design-text-token="mono-md"></pre>
+              </div>
+            </section>
+
+            <!-- Section 4: Exam & Production Rules -->
+            <section class="p-gutter-md rounded-lg bg-warning-container/40 border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-sm text-on-warning-container flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+                Important RHEL Exam &amp; Troubleshooting Rules
+              </h3>
+              <p id="th-rules" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></p>
+            </section>
+
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <button id="th-prev-btn" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Previous Chapter</button>
+              <button id="th-next-btn" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg" data-design-text-token="label-lg">Next Chapter</button>
+            </footer>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- VIEW 4: GRADED MARKS TEST -->
+    <main id="view-test" hidden class="flex-1 max-w-4xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Graded Marks Test</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Test your conceptual understanding across all 18 RHCSA &amp; DevOps chapters and track your marks.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span id="test-marks-badge" class="px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">Marks: 0 / 18</span>
+          <button id="reset-test-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">Reset</button>
+        </div>
+      </header>
+
+      <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+        <div id="test-progress-bar" class="h-full w-[5%] rounded-full bg-light-primary transition-all duration-surface-enter"></div>
+      </div>
+
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span id="test-chapter-pill" class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm" data-design-text-token="label-sm">Chapter 1 · Repository</span>
+          <span id="test-q-num" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">Question 1 of 18</span>
+        </div>
+
+        <h2 id="test-question-text" class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md"></h2>
+
+        <div id="test-options" class="grid grid-cols-1 gap-gutter-sm"></div>
+
+        <div id="test-explanation" hidden class="p-gutter-md rounded-md bg-light-surface-container flex flex-col gap-gutter-xs">
+          <span id="test-exp-title" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg"></span>
+          <p id="test-exp-body" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+          <div class="pt-gutter-xs">
+            <button id="test-read-theory-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">Read Full Chapter Theory</button>
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-sm">
+          <button id="test-prev-btn" type="button" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-surface-container border border-light-outline-variant font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Previous</button>
+          <button id="test-next-btn" type="button" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg" data-design-text-token="label-lg">Next question</button>
+        </footer>
+      </article>
+    </main>
+
+    <!-- VIEW 4: CHAPTER MINDMAP & CONCEPT GUIDE -->
+    <main id="view-mindmap" hidden class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Chapter Mindmap &amp; Concept Guide</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Pick any chapter to explore its visual concept map, key config files, ports, and essential commands.
+          </p>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Chapter Selector List -->
+        <aside class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-xs max-h-[600px] overflow-y-auto" id="mindmap-chapter-list"></aside>
+
+        <!-- Right: Visual Mindmap Canvas -->
+        <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col gap-gutter-xl">
+
+            <!-- Central Mindmap Node -->
+            <div class="flex flex-col items-center text-center gap-gutter-sm pb-gutter-lg border-b border-light-outline-variant">
+              <span id="mm-cat-badge" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">Core &amp; Storage</span>
+              <h2 id="mm-title" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">1. Repository (DNF / YUM)</h2>
+              <p id="mm-summary" class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg"></p>
+            </div>
+
+            <!-- 4 Mindmap Branches -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <div class="p-gutter-md rounded-lg bg-light-primary-container/40 border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-light-primary inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lightbulb</span> Core Concept
+                </span>
+                <p id="mm-concept" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></p>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-light-secondary-container/40 border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-light-secondary inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">folder</span> Config Files &amp; Ports
+                </span>
+                <p id="mm-config" class="font-mono text-mono-md text-light-on-surface break-words" data-design-text-token="mono-md"></p>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-teal-container/40 border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-teal inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">terminal</span> Must-Know Commands
+                </span>
+                <p id="mm-commands" class="font-mono text-mono-md text-light-on-surface break-words" data-design-text-token="mono-md"></p>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-warning-container/40 border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-on-warning-container inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">warning</span> Exam Gotcha
+                </span>
+                <p id="mm-gotcha" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></p>
+              </div>
+            </div>
+
+            <footer class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <button id="mm-to-cli" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg" data-design-text-token="label-lg">Practice in Command Lab</button>
+              <button id="mm-to-test" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Take Theory Question</button>
+            </footer>
+          </article>
+        </section>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const chapters = [
+        {
+          id: 1, name: 'Repository', cat: 'Core & Storage', done: true, dateNote: '2 Dec',
+          summary: 'Configure local or remote DNF/YUM software repositories to install and update RHEL packages cleanly.',
+          concept: 'RHEL uses DNF with BaseOS (core OS) and AppStream (apps/runtimes) repos. Repo definitions live as .repo files.',
+          config: '/etc/yum.repos.d/*.repo | dnf.conf',
+          commands: 'dnf repolist | dnf config-manager --add-repo <url>',
+          gotcha: 'Always verify GPG check settings (gpgcheck=0 or valid gpgkey) and run dnf clean all after editing.',
+          cliTask: 'Add the AppStream repository at http://repo.lab.local/AppStream using dnf config-manager.',
+          cliAccept: ['dnf config-manager --add-repo http://repo.lab.local/AppStream', 'yum-config-manager --add-repo http://repo.lab.local/AppStream'],
+          cliHint: 'dnf config-manager --add-repo http://repo.lab.local/AppStream',
+          cliOut: 'Adding repo from: http://repo.lab.local/AppStream\nRepository added successfully.',
+          q: 'Where are DNF repository configuration files stored on RHEL 9?',
+          opts: ['/etc/dnf/repos/', '/etc/yum.repos.d/', '/var/cache/dnf/', '/usr/lib/repos.d/'],
+          ans: 1,
+          exp: 'All custom and system .repo files are stored inside /etc/yum.repos.d/.'
+        },
+        {
+          id: 2, name: 'Run level', cat: 'Core & Storage', done: true, dateNote: '2 Dec',
+          summary: 'Control system boot targets (systemd targets) like graphical.target and multi-user.target.',
+          concept: 'Systemd replaces legacy SysV runlevels (3 & 5) with targets: multi-user.target (CLI) and graphical.target (GUI).',
+          config: '/etc/systemd/system/default.target',
+          commands: 'systemctl get-default | systemctl set-default multi-user.target',
+          gotcha: 'Using isolate changes the current session immediately, while set-default persists across reboots.',
+          cliTask: 'Set the default systemd boot target to multi-user.target.',
+          cliAccept: ['systemctl set-default multi-user.target'],
+          cliHint: 'systemctl set-default multi-user.target',
+          cliOut: 'Removed "/etc/systemd/system/default.target".\nCreated symlink /etc/systemd/system/default.target -> /usr/lib/systemd/system/multi-user.target.',
+          q: 'Which systemd target corresponds to legacy Runlevel 3 (multi-user CLI without GUI)?',
+          opts: ['rescue.target', 'graphical.target', 'multi-user.target', 'basic.target'],
+          ans: 2,
+          exp: 'multi-user.target provides full networking and multi-user CLI without a graphical desktop.'
+        },
+        {
+          id: 3, name: 'LVM', cat: 'Core & Storage', done: false,
+          summary: 'Create, resize, and manage Physical Volumes (PV), Volume Groups (VG), and Logical Volumes (LV).',
+          concept: 'LVM abstracts physical disks into flexible pools: PV -> VG -> LV -> Filesystem (XFS/ext4).',
+          config: '/etc/fstab | /dev/vg_name/lv_name',
+          commands: 'pvcreate | vgcreate | lvcreate -L 500M -n lv_data vg_data | lvextend -r',
+          gotcha: 'XFS filesystems can be grown with lvextend -r (xfs_growfs), but XFS CANNOT be shrunk.',
+          cliTask: 'Create a 500M logical volume named lv_data inside volume group vg_data.',
+          cliAccept: ['lvcreate -L 500M -n lv_data vg_data', 'lvcreate -n lv_data -L 500M vg_data'],
+          cliHint: 'lvcreate -L 500M -n lv_data vg_data',
+          cliOut: '  Logical volume "lv_data" created.',
+          q: 'Which flag with lvextend automatically resizes the underlying filesystem?',
+          opts: ['-f', '-r', '-n', '-L'],
+          ans: 1,
+          exp: 'lvextend -r invokes fsadm to resize ext4 or XFS filesystems right after extending the LV.'
+        },
+        {
+          id: 4, name: 'Swap memory', cat: 'Core & Storage', done: false,
+          summary: 'Configure swap partitions or swap files to extend virtual memory and persist them in /etc/fstab.',
+          concept: 'Swap acts as overflow memory on disk when RAM is under pressure. Needs mkswap + swapon.',
+          config: '/etc/fstab (type: swap, mount: none)',
+          commands: 'mkswap /dev/sdb2 | swapon /dev/sdb2 | swapon -s | free -h',
+          gotcha: 'Set partition type to Linux swap (82) and always test /etc/fstab with swapon -a.',
+          cliTask: 'Format /dev/sdb2 as swap space.',
+          cliAccept: ['mkswap /dev/sdb2'],
+          cliHint: 'mkswap /dev/sdb2',
+          cliOut: 'Setting up swapspace version 1, size = 1 GiB (1073737728 bytes)\nUUID=a1b2c3d4-5678-90ab-cdef-1234567890ab',
+          q: 'Which command activates all swap entries listed in /etc/fstab?',
+          opts: ['mount -a', 'swapon -a', 'mkswap -a', 'free -a'],
+          ans: 1,
+          exp: 'swapon -a reads /etc/fstab and activates all devices marked with swap.'
+        },
+        {
+          id: 5, name: 'Cockpit', cat: 'Ops & HA', done: false,
+          summary: 'Enable and access RHEL web-based system administration console on port 9090.',
+          concept: 'Cockpit provides a lightweight browser UI for logs, storage, networking, and terminal access.',
+          config: 'Port 9090/tcp | cockpit.socket',
+          commands: 'systemctl enable --now cockpit.socket | firewall-cmd --add-service=cockpit --permanent',
+          gotcha: 'Enable cockpit.socket (not cockpit.service) so systemd starts it on demand.',
+          cliTask: 'Enable and start the cockpit socket immediately.',
+          cliAccept: ['systemctl enable --now cockpit.socket'],
+          cliHint: 'systemctl enable --now cockpit.socket',
+          cliOut: 'Created symlink /etc/systemd/system/sockets.target.wants/cockpit.socket -> /usr/lib/systemd/system/cockpit.socket.',
+          q: 'Which TCP port does the Cockpit web console listen on by default?',
+          opts: ['8080', '9090', '443', '8443'],
+          ans: 1,
+          exp: 'Cockpit listens on HTTPS port 9090 by default.'
+        },
+        {
+          id: 6, name: 'RAID', cat: 'Core & Storage', done: false,
+          summary: 'Build software RAID arrays (RAID 0, 1, 5) using mdadm for redundancy and performance.',
+          concept: 'mdadm combines multiple block devices into a single /dev/md0 array with mirroring or parity.',
+          config: '/etc/mdadm.conf | /proc/mdstat',
+          commands: 'mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdb1 /dev/sdc1',
+          gotcha: 'Save array metadata to /etc/mdadm.conf using mdadm --detail --scan.',
+          cliTask: 'Check the live status of active software RAID arrays in /proc/mdstat.',
+          cliAccept: ['cat /proc/mdstat'],
+          cliHint: 'cat /proc/mdstat',
+          cliOut: 'Personalities : [raid1]\nmd0 : active raid1 sdc1[1] sdb1[0]\n      1047552 blocks super 1.2 [2/2] [UU]',
+          q: 'What is the minimum number of disks required for a RAID 5 array?',
+          opts: ['2', '3', '4', '5'],
+          ans: 1,
+          exp: 'RAID 5 uses distributed parity and requires at least 3 disks.'
+        },
+        {
+          id: 7, name: 'SSH', cat: 'Network & Sharing', done: false,
+          summary: 'Secure remote shell access with key-based authentication, custom ports, and sshd_config hardening.',
+          concept: 'SSH encrypts remote sessions on port 22. Key pairs (id_ed25519/id_rsa) allow passwordless login.',
+          config: '/etc/ssh/sshd_config | ~/.ssh/authorized_keys | Port 22',
+          commands: 'ssh-keygen | ssh-copy-id user@host | systemctl restart sshd',
+          gotcha: 'If you change SSH port, update SELinux with semanage port -a -t ssh_port_t -p tcp <port>.',
+          cliTask: 'Copy your public SSH key to user student at server1.',
+          cliAccept: ['ssh-copy-id student@server1'],
+          cliHint: 'ssh-copy-id student@server1',
+          cliOut: '/usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed.\nNumber of key(s) added: 1',
+          q: 'Which file on the remote server stores public keys allowed for SSH login?',
+          opts: ['~/.ssh/known_hosts', '~/.ssh/id_rsa.pub', '~/.ssh/authorized_keys', '/etc/ssh/ssh_config'],
+          ans: 2,
+          exp: '~/.ssh/authorized_keys holds the public keys authorized to log into that user account.'
+        },
+        {
+          id: 8, name: 'iSCSI', cat: 'Core & Storage', done: false,
+          summary: 'Connect to remote block storage targets over IP networks using iscsiadm initiator.',
+          concept: 'iSCSI transports SCSI block commands over TCP/IP (port 3260). Initiators discover and log into Targets.',
+          config: '/etc/iscsi/initiatorname.iscsi | Port 3260/tcp',
+          commands: 'iscsiadm -m discovery -t st -p <ip> | iscsiadm -m node -T <iqn> -l',
+          gotcha: 'Always use _netdev in /etc/fstab for iSCSI volumes so boot waits for networking.',
+          cliTask: 'Discover iSCSI targets on portal 192.168.10.50 using sendtargets.',
+          cliAccept: ['iscsiadm -m discovery -t st -p 192.168.10.50', 'iscsiadm -m discovery -t sendtargets -p 192.168.10.50'],
+          cliHint: 'iscsiadm -m discovery -t st -p 192.168.10.50',
+          cliOut: '192.168.10.50:3260,1 iqn.2026-01.local.lab:target1',
+          q: 'Which /etc/fstab mount option ensures the OS waits for network before mounting an iSCSI disk?',
+          opts: ['nofail', '_netdev', 'defaults', 'sync'],
+          ans: 1,
+          exp: '_netdev tells systemd to delay mounting until the network stack is online.'
+        },
+        {
+          id: 9, name: 'Web server', cat: 'Network & Sharing', done: false,
+          summary: 'Deploy Apache (httpd) or Nginx virtual hosts with SELinux contexts and firewalld rules.',
+          concept: 'httpd serves web content from /var/www/html on ports 80 (HTTP) and 443 (HTTPS).',
+          config: '/etc/httpd/conf/httpd.conf | /etc/httpd/conf.d/*.conf',
+          commands: 'dnf install httpd | systemctl enable --now httpd | firewall-cmd --add-service=http --permanent',
+          gotcha: 'Custom document roots need SELinux type httpd_sys_content_t via semanage fcontext + restorecon.',
+          cliTask: 'Allow HTTP traffic permanently in firewalld.',
+          cliAccept: ['firewall-cmd --add-service=http --permanent', 'firewall-cmd --permanent --add-service=http'],
+          cliHint: 'firewall-cmd --add-service=http --permanent',
+          cliOut: 'success',
+          q: 'Which SELinux file context type is required for Apache web content?',
+          opts: ['samba_share_t', 'httpd_sys_content_t', 'public_content_t', 'nfs_t'],
+          ans: 1,
+          exp: 'httpd_sys_content_t allows Apache to read and serve static web files.'
+        },
+        {
+          id: 10, name: 'FTP server', cat: 'Network & Sharing', done: false,
+          summary: 'Configure vsftpd for file transfers, passive ports, and anonymous or local user access.',
+          concept: 'vsftpd (Very Secure FTP Daemon) handles FTP on port 21 plus passive data ports.',
+          config: '/etc/vsftpd/vsftpd.conf | /var/ftp/pub | Port 21/tcp',
+          commands: 'systemctl enable --now vsftpd | setsebool -P ftpd_full_access on',
+          gotcha: 'FTP is unencrypted by default; open firewalld ftp service and check SELinux booleans.',
+          cliTask: 'Enable the SELinux boolean ftpd_full_access persistently.',
+          cliAccept: ['setsebool -P ftpd_full_access on', 'setsebool -P ftpd_full_access 1'],
+          cliHint: 'setsebool -P ftpd_full_access on',
+          cliOut: 'Boolean ftpd_full_access is now on (persistent).',
+          q: 'Which configuration file controls vsftpd behavior?',
+          opts: ['/etc/ftp.conf', '/etc/vsftpd/vsftpd.conf', '/etc/ssh/sshd_config', '/etc/httpd/ftp.conf'],
+          ans: 1,
+          exp: '/etc/vsftpd/vsftpd.conf is the main configuration file for vsftpd.'
+        },
+        {
+          id: 11, name: 'SFTP', cat: 'Network & Sharing', done: false,
+          summary: 'Provide encrypted file transfer over SSH with optional ChrootDirectory jails.',
+          concept: 'SFTP runs inside the SSH subsystem on port 22, requiring no separate FTP daemon.',
+          config: '/etc/ssh/sshd_config (Subsystem sftp, Match Group)',
+          commands: 'sftp user@host | put file.txt | get remote.txt',
+          gotcha: 'For ChrootDirectory, the chroot folder and all parents MUST be owned by root with 755 permissions.',
+          cliTask: 'Connect via SFTP to user student on host server1.',
+          cliAccept: ['sftp student@server1'],
+          cliHint: 'sftp student@server1',
+          cliOut: 'Connected to server1.\nsftp> ',
+          q: 'Which port does SFTP use by default?',
+          opts: ['20', '21', '22', '990'],
+          ans: 2,
+          exp: 'SFTP operates as a subsystem of SSH over TCP port 22.'
+        },
+        {
+          id: 12, name: 'NFS', cat: 'Network & Sharing', done: false,
+          summary: 'Export and mount Linux-to-Linux shared directories using Network File System (NFSv4).',
+          concept: 'NFS server exports directories in /etc/exports; clients mount them using mount -t nfs or /etc/fstab.',
+          config: '/etc/exports | Port 2049/tcp',
+          commands: 'exportfs -arv | showmount -e server1 | mount server1:/share /mnt',
+          gotcha: 'Open nfs, mountd, and rpc-bind in firewalld on the NFS server.',
+          cliTask: 'Re-export all directories defined in /etc/exports.',
+          cliAccept: ['exportfs -arv', 'exportfs -a'],
+          cliHint: 'exportfs -arv',
+          cliOut: 'exporting 192.168.10.0/24:/srv/nfs',
+          q: 'Which file defines shared directories and client permissions on an NFS server?',
+          opts: ['/etc/fstab', '/etc/exports', '/etc/nfs.conf', '/etc/samba/smb.conf'],
+          ans: 1,
+          exp: '/etc/exports lists each exported directory, allowed hosts, and options like (rw,sync).'
+        },
+        {
+          id: 13, name: 'AutoFS', cat: 'Network & Sharing', done: false,
+          summary: 'Automatically mount NFS/SMB shares on demand and unmount them when idle.',
+          concept: 'autofs watches a parent mount directory via /etc/auto.master and mounts subpaths only when accessed.',
+          config: '/etc/auto.master | /etc/auto.master.d/*.autofs',
+          commands: 'systemctl enable --now autofs | automount -m',
+          gotcha: 'Never create the sub-mount directory manually inside an indirect autofs mount point; autofs manages it.',
+          cliTask: 'Enable and start the autofs service.',
+          cliAccept: ['systemctl enable --now autofs'],
+          cliHint: 'systemctl enable --now autofs',
+          cliOut: 'Created symlink /etc/systemd/system/multi-user.target.wants/autofs.service.',
+          q: 'Which master configuration file does autofs read first?',
+          opts: ['/etc/fstab', '/etc/auto.master', '/etc/exports', '/etc/autofs.conf'],
+          ans: 1,
+          exp: '/etc/auto.master maps base mount points to their map files.'
+        },
+        {
+          id: 14, name: 'Samba', cat: 'Network & Sharing', done: false,
+          summary: 'Share files and printers across Linux and Windows clients using SMB/CIFS.',
+          concept: 'Samba runs smb and nmb daemons, authenticating Samba users created with smbpasswd.',
+          config: '/etc/samba/smb.conf | Port 445/tcp',
+          commands: 'testparm | smbpasswd -a student | smbclient //server1/share -U student',
+          gotcha: 'Linux users must also be added to Samba via smbpasswd -a <user>, and folders need samba_share_t.',
+          cliTask: 'Validate /etc/samba/smb.conf syntax using testparm.',
+          cliAccept: ['testparm'],
+          cliHint: 'testparm',
+          cliOut: 'Load smb config files from /etc/samba/smb.conf\nLoaded services file OK.',
+          q: 'Which command adds an existing Linux user to the Samba password database?',
+          opts: ['useradd -s', 'smbpasswd -a', 'passwd --smb', 'samba-add'],
+          ans: 1,
+          exp: 'smbpasswd -a <username> creates the Samba user credentials.'
+        },
+        {
+          id: 15, name: 'Migration', cat: 'Ops & HA', done: false,
+          summary: 'Plan and execute OS, storage, or workload migrations (e.g., Leapp / rsync / LVM pvmove).',
+          concept: 'Migrations move data or OS versions safely with pre-upgrade checks (leapp) or live block moves (pvmove).',
+          config: '/var/log/leapp/leapp-report.txt',
+          commands: 'leapp preupgrade | leapp upgrade | rsync -avz /data/ /new/',
+          gotcha: 'Always take a snapshot/backup and resolve Inhibitor findings in leapp-report.txt before upgrading.',
+          cliTask: 'Run a Leapp pre-upgrade assessment before migrating RHEL.',
+          cliAccept: ['leapp preupgrade'],
+          cliHint: 'leapp preupgrade',
+          cliOut: '==> Processing phase `Reports`\nReport written to /var/log/leapp/leapp-report.txt',
+          q: 'Which command checks for upgrade blockers before an in-place RHEL major version migration?',
+          opts: ['dnf check-update', 'leapp preupgrade', 'rpm -Va', 'grub2-mkconfig'],
+          ans: 1,
+          exp: 'leapp preupgrade generates a risk report without modifying the system.'
+        },
+        {
+          id: 16, name: 'Patching', cat: 'Ops & HA', done: false,
+          summary: 'Apply security advisories, kernel updates, and automated patching with dnf-automatic.',
+          concept: 'Patching keeps systems secure using targeted security updates or scheduled dnf-automatic timers.',
+          config: '/etc/dnf/automatic.conf',
+          commands: 'dnf update --security | dnf updateinfo list security | systemctl enable --now dnf-automatic.timer',
+          gotcha: 'Kernel updates require a reboot (or kpatch) to take effect; verify active kernel with uname -r.',
+          cliTask: 'Install only security updates using dnf.',
+          cliAccept: ['dnf update --security', 'dnf upgrade --security'],
+          cliHint: 'dnf update --security',
+          cliOut: 'Dependencies resolved.\nSecurity updates applied: 4 packages upgraded.',
+          q: 'Which command lists available security advisories without installing them?',
+          opts: ['dnf list installed', 'dnf updateinfo list security', 'rpm -qa', 'dnf history'],
+          ans: 1,
+          exp: 'dnf updateinfo list security displays pending security errata.'
+        },
+        {
+          id: 17, name: 'Monitoring', cat: 'Ops & HA', done: false,
+          summary: 'Monitor CPU, memory, disk I/O, processes, and systemd journal logs in real time.',
+          concept: 'Combine live tools (top, htop, vmstat, iostat) with historical logs (journalctl, sar).',
+          config: '/var/log/messages | /etc/systemd/journald.conf',
+          commands: 'journalctl -xeu sshd | top | free -h | df -hT | ss -tulnp',
+          gotcha: 'Check ss -tulnp to verify which process is bound to a port before troubleshooting firewalld.',
+          cliTask: 'List all listening TCP and UDP sockets with process names using ss.',
+          cliAccept: ['ss -tulnp', 'ss -tunlp'],
+          cliHint: 'ss -tulnp',
+          cliOut: 'Netid State  Local Address:Port  Process\ntcp   LISTEN 0.0.0.0:22          users:(("sshd",pid=1042,fd=3))',
+          q: 'Which journalctl flag filters logs for a specific systemd service unit?',
+          opts: ['-f', '-u', '-p', '-n'],
+          ans: 1,
+          exp: 'journalctl -u <unit> shows log entries for that specific service.'
+        },
+        {
+          id: 18, name: 'Clustering', cat: 'Ops & HA', done: false,
+          summary: 'Build High Availability (HA) clusters with Pacemaker, Corosync, pcs, and fencing (STONITH).',
+          concept: 'Corosync handles cluster membership/quorum; Pacemaker manages resource failover; STONITH isolates failed nodes.',
+          config: '/etc/corosync/corosync.conf | Port 5405/udp, 2224/tcp',
+          commands: 'pcs status | pcs cluster auth | pcs resource create',
+          gotcha: 'Never disable STONITH in production; fencing prevents split-brain data corruption.',
+          cliTask: 'Check the health, nodes, and resources of a Pacemaker cluster using pcs.',
+          cliAccept: ['pcs status'],
+          cliHint: 'pcs status',
+          cliOut: 'Cluster name: rhel_ha\n2 nodes configured\nOnline: [ node1 node2 ]',
+          q: 'Which component in a RHEL HA cluster is responsible for messaging and quorum?',
+          opts: ['Pacemaker', 'Corosync', 'pcsd', 'DRBD'],
+          ans: 1,
+          exp: 'Corosync provides cluster membership and quorum messaging, while Pacemaker manages resources.'
+        }
+      ];
+
+      // State with safe storage
+      let state = {
+        completed: [1, 2],
+        cliSolved: [],
+        testAnswers: {}
+      };
+      try {
+        const saved = localStorage.getItem('rhcsa_lab_state_v1');
+        if (saved) state = JSON.parse(saved);
+      } catch (e) {}
+
+      function saveState() {
+        try { localStorage.setItem('rhcsa_lab_state_v1', JSON.stringify(state)); } catch (e) {}
+      }
+
+      // Navigation
+      const views = {
+        monitor: document.getElementById('view-monitor'),
+        theory: document.getElementById('view-theory'),
+        terminal: document.getElementById('view-terminal'),
+        test: document.getElementById('view-test'),
+        mindmap: document.getElementById('view-mindmap')
+      };
+
+      function showView(name) {
+        Object.keys(views).forEach((k) => { views[k].hidden = k !== name; });
+        document.querySelectorAll('.nav-tab').forEach((btn) => {
+          const active = btn.getAttribute('data-view') === name;
+          btn.setAttribute('aria-current', active ? 'page' : 'false');
+          btn.className = active
+            ? 'nav-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-lg whitespace-nowrap'
+            : 'nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg whitespace-nowrap';
+        });
+        document.querySelectorAll('.m-nav-tab').forEach((btn) => {
+          const active = btn.getAttribute('data-view') === name;
+          btn.className = active
+            ? 'm-nav-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm whitespace-nowrap shrink-0'
+            : 'm-nav-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-sm whitespace-nowrap shrink-0';
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('[data-view]').forEach((el) => {
+        el.addEventListener('click', () => showView(el.getAttribute('data-view')));
+      });
+
+      // Render Monitor & Chapters
+      const grid = document.getElementById('chapters-grid');
+      let activeCat = 'all';
+
+      function updateStats() {
+        const doneCount = state.completed.length;
+        const cliCount = state.cliSolved.length;
+        const answeredIds = Object.keys(state.testAnswers);
+        let correctCount = 0;
+        answeredIds.forEach((id) => {
+          const ch = chapters.find((c) => c.id === Number(id));
+          if (ch && state.testAnswers[id] === ch.ans) correctCount++;
+        });
+
+        const pct = Math.round((doneCount / chapters.length) * 100);
+        document.getElementById('header-progress-pill').textContent = `${doneCount} / 18 done`;
+        document.getElementById('stat-chapters').textContent = `${doneCount}/18`;
+        document.getElementById('stat-cli').textContent = `${cliCount}/18`;
+        document.getElementById('stat-marks').textContent = answeredIds.length ? `${correctCount}/${answeredIds.length}` : '--';
+        document.getElementById('readiness-pct').textContent = `${pct}%`;
+        document.getElementById('readiness-bar').style.width = `${pct}%`;
+        document.getElementById('test-marks-badge').textContent = `Marks: ${correctCount} / ${chapters.length}`;
+      }
+
+      function renderChapters() {
+        grid.innerHTML = '';
+        chapters
+          .filter((ch) => activeCat === 'all' || ch.cat === activeCat)
+          .forEach((ch) => {
+            const isDone = state.completed.includes(ch.id);
+            const isCli = state.cliSolved.includes(ch.id);
+            const card = document.createElement('article');
+            card.className = 'h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-[0_8px_24px_-6px_rgba(25,27,35,0.06)] flex flex-col justify-between gap-gutter-md';
+            card.innerHTML = `
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm" data-design-text-token="label-sm">${ch.cat}</span>
+                  <button type="button" class="toggle-done-btn px-gutter-sm py-gutter-xs rounded-full ${isDone ? 'bg-success-container text-on-success-container' : 'bg-light-surface-container text-light-on-surface-variant'} font-body text-label-sm inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">${isDone ? 'check_circle' : 'radio_button_unchecked'}</span>
+                    ${isDone ? (ch.dateNote ? 'Done · ' + ch.dateNote : 'Completed') : 'Mark done'}
+                  </button>
+                </div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">${ch.id}. ${ch.name}</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">${ch.summary}</p>
+              </div>
+              <footer class="flex flex-wrap items-center gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" class="open-cli-btn px-gutter-sm py-gutter-xs rounded-full ${isCli ? 'bg-success-container text-on-success-container' : 'bg-light-primary text-light-on-primary'} font-body text-label-sm" data-design-text-token="label-sm">${isCli ? 'CLI Passed' : 'CLI Lab'}</button>
+                <button type="button" class="open-theory-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">Theory</button>
+                <button type="button" class="open-test-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-label-sm" data-design-text-token="label-sm">Test</button>
+                <button type="button" class="open-mm-btn px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm" data-design-text-token="label-sm">Mindmap</button>
+              </footer>
+            `;
+
+            card.querySelector('.toggle-done-btn').addEventListener('click', () => {
+              if (state.completed.includes(ch.id)) {
+                state.completed = state.completed.filter((id) => id !== ch.id);
+              } else {
+                state.completed.push(ch.id);
+              }
+              saveState();
+              updateStats();
+              renderChapters();
+            });
+            card.querySelector('.open-cli-btn').addEventListener('click', () => {
+              loadCliChapter(ch.id);
+              showView('terminal');
+            });
+            card.querySelector('.open-theory-btn').addEventListener('click', () => {
+              loadTheory(ch.id);
+              showView('theory');
+            });
+            card.querySelector('.open-test-btn').addEventListener('click', () => {
+              loadTestQuestion(ch.id - 1);
+              showView('test');
+            });
+            card.querySelector('.open-mm-btn').addEventListener('click', () => {
+              loadMindmap(ch.id);
+              showView('mindmap');
+            });
+            grid.appendChild(card);
+          });
+      }
+
+      document.querySelectorAll('.cat-filter').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCat = btn.getAttribute('data-cat');
+          document.querySelectorAll('.cat-filter').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'cat-filter px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm'
+              : 'cat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-label-sm';
+          });
+          renderChapters();
+        });
+      });
+
+      // Terminal Lab
+      let currentCliId = 1;
+      const cliSelect = document.getElementById('cli-chapter-select');
+      chapters.forEach((ch) => {
+        const opt = document.createElement('option');
+        opt.value = ch.id;
+        opt.textContent = `${ch.id}. ${ch.name}`;
+        cliSelect.appendChild(opt);
+      });
+
+      const termOutput = document.getElementById('terminal-output');
+      const termInput = document.getElementById('terminal-input');
+      const cliHintBox = document.getElementById('cli-hint-box');
+
+      function appendTermLine(text, cls) {
+        const div = document.createElement('div');
+        div.className = cls;
+        div.style.whiteSpace = 'pre-wrap';
+        div.textContent = text;
+        termOutput.appendChild(div);
+        termOutput.scrollTop = termOutput.scrollHeight;
+      }
+
+      function loadCliChapter(id) {
+        currentCliId = Number(id);
+        cliSelect.value = String(currentCliId);
+        const ch = chapters.find((c) => c.id === currentCliId);
+        const solved = state.cliSolved.includes(ch.id);
+
+        document.getElementById('cli-badge').textContent = `Chapter ${ch.id} · ${ch.name}`;
+        document.getElementById('cli-task-title').textContent = `Lab ${ch.id}: ${ch.name}`;
+        document.getElementById('cli-task-desc').textContent = ch.cliTask;
+        document.getElementById('cli-hint-text').textContent = ch.cliHint;
+        cliHintBox.hidden = true;
+
+        const statusEl = document.getElementById('cli-task-status');
+        statusEl.textContent = solved ? 'Solved' : 'Pending';
+        statusEl.className = solved
+          ? 'px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm'
+          : 'px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-body text-label-sm';
+
+        const chipsWrap = document.getElementById('cli-quick-chips');
+        chipsWrap.innerHTML = '';
+        ch.cliHint.split(' ').slice(0, 4).forEach((token) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant font-mono text-mono-md text-light-on-surface hover:bg-light-primary-container';
+          b.textContent = token;
+          b.addEventListener('click', () => {
+            termInput.value = (termInput.value ? termInput.value + ' ' : '') + token;
+            termInput.focus();
+          });
+          chipsWrap.appendChild(b);
+        });
+      }
+
+      cliSelect.addEventListener('change', () => loadCliChapter(cliSelect.value));
+      document.getElementById('cli-hint-btn').addEventListener('click', () => {
+        cliHintBox.hidden = !cliHintBox.hidden;
+      });
+      document.getElementById('cli-answer-btn').addEventListener('click', () => {
+        const ch = chapters.find((c) => c.id === currentCliId);
+        termInput.value = ch.cliAccept[0];
+        termInput.focus();
+      });
+      document.getElementById('cli-next-btn').addEventListener('click', () => {
+        const next = currentCliId >= chapters.length ? 1 : currentCliId + 1;
+        loadCliChapter(next);
+      });
+      document.getElementById('cli-clear-btn').addEventListener('click', () => {
+        termOutput.innerHTML = '';
+      });
+
+      document.getElementById('terminal-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const raw = termInput.value.trim();
+        if (!raw) return;
+        appendTermLine(`[student@rhel9-lab ~]$ ${raw}`, 'text-dark-primary');
+        termInput.value = '';
+
+        if (raw === 'help') {
+          appendTermLine('Commands: type the exact RHEL command for the active lab, "clear", or "ls".', 'text-dark-on-surface-variant');
+          return;
+        }
+        if (raw === 'clear') {
+          termOutput.innerHTML = '';
+          return;
+        }
+        if (raw === 'ls') {
+          appendTermLine('anaconda-ks.cfg  notes.txt  rhcsa-lab/', 'text-dark-on-surface');
+          return;
+        }
+
+        const ch = chapters.find((c) => c.id === currentCliId);
+        const normalized = raw.replace(/\s+/g, ' ');
+        const matched = ch.cliAccept.some((acc) => acc.toLowerCase() === normalized.toLowerCase());
+
+        if (matched) {
+          appendTermLine(ch.cliOut, 'text-dark-on-surface');
+          appendTermLine(`[PASS] Chapter ${ch.id} (${ch.name}) command verified!`, 'text-success');
+          if (!state.cliSolved.includes(ch.id)) state.cliSolved.push(ch.id);
+          if (!state.completed.includes(ch.id)) state.completed.push(ch.id);
+          saveState();
+          updateStats();
+          renderChapters();
+          loadCliChapter(ch.id);
+        } else {
+          appendTermLine(`bash: command check failed for Lab ${ch.id}. Try "Show hint" if needed.`, 'text-dark-error');
+        }
+      });
+
+      // Theory & Marks Test
+      let testIdx = 0;
+      const testOpts = document.getElementById('test-options');
+      const testExp = document.getElementById('test-explanation');
+
+      function loadTestQuestion(idx) {
+        testIdx = idx;
+        const ch = chapters[testIdx];
+        document.getElementById('test-chapter-pill').textContent = `Chapter ${ch.id} · ${ch.name}`;
+        document.getElementById('test-q-num').textContent = `Question ${testIdx + 1} of ${chapters.length}`;
+        document.getElementById('test-question-text').textContent = ch.q;
+        document.getElementById('test-progress-bar').style.width = `${((testIdx + 1) / chapters.length) * 100}%`;
+
+        const savedAns = state.testAnswers[ch.id];
+        testOpts.innerHTML = '';
+        testExp.hidden = savedAns === undefined;
+
+        if (savedAns !== undefined) {
+          document.getElementById('test-exp-title').textContent = savedAns === ch.ans ? 'Correct (+1 mark)' : 'Incorrect (0 marks)';
+          document.getElementById('test-exp-body').textContent = ch.exp;
+        }
+
+        ch.opts.forEach((optText, i) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          let cls = 'text-left p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary font-body text-body-lg text-light-on-surface transition-colors duration-state-change';
+          if (savedAns !== undefined) {
+            if (i === ch.ans) cls = 'text-left p-gutter-md rounded-md bg-success-container text-on-success-container border border-success font-body text-label-lg';
+            else if (i === savedAns) cls = 'text-left p-gutter-md rounded-md bg-light-error-container text-light-on-error-container border border-light-error font-body text-label-lg';
+          }
+          btn.className = cls;
+          btn.textContent = optText;
+          btn.addEventListener('click', () => {
+            state.testAnswers[ch.id] = i;
+            saveState();
+            updateStats();
+            loadTestQuestion(testIdx);
+          });
+          testOpts.appendChild(btn);
+        });
+      }
+
+      document.getElementById('test-prev-btn').addEventListener('click', () => {
+        loadTestQuestion(testIdx <= 0 ? chapters.length - 1 : testIdx - 1);
+      });
+      document.getElementById('test-next-btn').addEventListener('click', () => {
+        loadTestQuestion(testIdx >= chapters.length - 1 ? 0 : testIdx + 1);
+      });
+      document.getElementById('reset-test-btn').addEventListener('click', () => {
+        state.testAnswers = {};
+        saveState();
+        updateStats();
+        loadTestQuestion(0);
+      });
+
+      // Mindmap & Concept Guide
+      const mmList = document.getElementById('mindmap-chapter-list');
+      let currentMmId = 1;
+
+      function loadMindmap(id) {
+        currentMmId = Number(id);
+        const ch = chapters.find((c) => c.id === currentMmId);
+        document.getElementById('mm-cat-badge').textContent = ch.cat;
+        document.getElementById('mm-title').textContent = `${ch.id}. ${ch.name}`;
+        document.getElementById('mm-summary').textContent = ch.summary;
+        document.getElementById('mm-concept').textContent = ch.concept;
+        document.getElementById('mm-config').textContent = ch.config;
+        document.getElementById('mm-commands').textContent = ch.commands;
+        document.getElementById('mm-gotcha').textContent = ch.gotcha;
+
+        mmList.innerHTML = '';
+        chapters.forEach((item) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          const active = item.id === currentMmId;
+          b.className = active
+            ? 'w-full text-left px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-body text-label-lg'
+            : 'w-full text-left px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-light-surface-container-low font-body text-body-md';
+          b.textContent = `${item.id}. ${item.name}`;
+          b.addEventListener('click', () => loadMindmap(item.id));
+          mmList.appendChild(b);
+        });
+      }
+
+      document.getElementById('mm-to-cli').addEventListener('click', () => {
+        loadCliChapter(currentMmId);
+        showView('terminal');
+      });
+      document.getElementById('mm-to-test').addEventListener('click', () => {
+        loadTestQuestion(currentMmId - 1);
+        showView('test');
+      });
+
+      document.getElementById('test-read-theory-btn').addEventListener('click', () => {
+        const ch = chapters[testIdx];
+        loadTheory(ch.id);
+        showView('theory');
+      });
+
+      // Detailed RHEL 9 Theory Docs (all 18 chapters in easy language)
+      const theoryDocs = {
+        1: {
+          overview: 'In Red Hat Enterprise Linux (RHEL 9), software is packaged as RPM files and installed via DNF (Dandified YUM). A repository is simply a folder or web server containing RPM packages plus metadata so DNF can automatically resolve dependencies. RHEL splits official packages into two main repos: BaseOS (core kernel, systemd, basic tools) and AppStream (web servers, databases, Python, developer tools).',
+          arch: [
+            'BaseOS Repository: Contains core operating system packages required for basic boot and hardware support.',
+            'AppStream Repository: Provides user-space applications, runtime languages, and modular packages.',
+            '.repo Files: Plain text INI-style files stored in /etc/yum.repos.d/ telling DNF where to find packages.',
+            'GPG Signature Check: Verifies that packages were signed by Red Hat and not tampered with.'
+          ],
+          steps: [
+            'Create a .repo file inside /etc/yum.repos.d/ (or use dnf config-manager --add-repo <URL>).',
+            'Define a unique [repo-id], human-readable name, baseurl (http://, https://, or file:///), enabled=1, and gpgcheck.',
+            'Clear old metadata cache with dnf clean all and verify active repos with dnf repolist.'
+          ],
+          snippet: `[BaseOS]\nname=RHEL 9 BaseOS\nbaseurl=http://repo.lab.local/BaseOS\nenabled=1\ngpgcheck=0\n\n# Or add via CLI:\ndnf config-manager --add-repo http://repo.lab.local/AppStream`,
+          rules: 'In the RHCSA exam, you must configure BaseOS and AppStream repositories first before installing any packages. Always run dnf repolist to confirm zero errors.'
+        },
+        2: {
+          overview: 'When Linux boots, systemd (PID 1) decides which services and user interfaces to start. Instead of old numbered "runlevels" (like Runlevel 3 or 5), RHEL 9 uses systemd Targets. A target is a group of services and units that bring the system to a specific state—such as a text-only server (multi-user.target) or a full desktop (graphical.target).',
+          arch: [
+            'multi-user.target (Legacy Runlevel 3): Full networking and multi-user login via CLI, no GUI.',
+            'graphical.target (Legacy Runlevel 5): Everything in multi-user.target plus the GNOME graphical display manager.',
+            'rescue.target (Runlevel 1): Single-user root shell with basic filesystems mounted for repair.',
+            'emergency.target: Minimal shell with root filesystem mounted read-only—used when /etc/fstab fails.'
+          ],
+          steps: [
+            'Check the current default boot target with: systemctl get-default.',
+            'Change the persistent default target for future reboots: systemctl set-default multi-user.target.',
+            'Switch the running system immediately without rebooting: systemctl isolate multi-user.target.'
+          ],
+          snippet: `# View current default target\nsystemctl get-default\n\n# Set persistent default to CLI mode\nsystemctl set-default multi-user.target\n\n# Switch immediately\nsystemctl isolate multi-user.target`,
+          rules: 'Remember the difference: systemctl isolate changes the target NOW (temporary until reboot), while systemctl set-default updates the /etc/systemd/system/default.target symlink for future boots.'
+        },
+        3: {
+          overview: 'Logical Volume Manager (LVM) lets you combine physical hard drives into flexible virtual storage pools. Unlike standard disk partitions—which are fixed in size and hard to move—LVM allows you to grow filesystems on the fly without unmounting data, or span a single folder across multiple physical disks.',
+          arch: [
+            'Physical Volume (PV): A raw disk or partition initialized for LVM using pvcreate (e.g., /dev/sdb1).',
+            'Volume Group (VG): A storage pool created by combining one or more PVs using vgcreate. Divided into Physical Extents (PE, default 4 MiB).',
+            'Logical Volume (LV): Virtual partitions carved out of a VG using lvcreate. You format the LV with XFS or ext4 and mount it.',
+            'Device Path: Accessible via /dev/<vg_name>/<lv_name> or /dev/mapper/<vg_name>-<lv_name>.'
+          ],
+          steps: [
+            'Initialize the disk/partition as a PV: pvcreate /dev/sdb1.',
+            'Create a Volume Group (optionally specify extent size with -s 16M): vgcreate vg_data /dev/sdb1.',
+            'Create a Logical Volume: lvcreate -L 500M -n lv_data vg_data (or -l 50 for 50 extents).',
+            'Format with XFS or ext4 (mkfs.xfs /dev/vg_data/lv_data), add to /etc/fstab, and mount -a.'
+          ],
+          snippet: `pvcreate /dev/sdb1\nvgcreate -s 16M vg_data /dev/sdb1\nlvcreate -L 500M -n lv_data vg_data\nmkfs.xfs /dev/vg_data/lv_data\n# Extend LV + filesystem together:\nlvextend -r -L +300M /dev/vg_data/lv_data`,
+          rules: 'CRITICAL RHEL RULE: You can grow XFS filesystems online with lvextend -r, but XFS CANNOT be shrunk! Only ext4 can be reduced (and must be unmounted first). Always use -r with lvextend.'
+        },
+        4: {
+          overview: 'Swap space is reserved disk space that the Linux kernel uses as overflow memory when physical RAM fills up. Less-used memory pages are moved ("swapped out") to disk so active applications have enough RAM. You can create swap on a dedicated partition, an LVM logical volume, or a regular file.',
+          arch: [
+            'Swap Partition / LV: Dedicated block device formatted with swap signature (mkswap).',
+            'Swap Priority: If you have multiple swap areas, higher priority (pri=10) is used first.',
+            'Swappiness (vm.swappiness): Kernel parameter (0–100) controlling how aggressively Linux swaps memory to disk.'
+          ],
+          steps: [
+            'Create a partition (type Linux swap / 82) or Logical Volume.',
+            'Format it as swap: mkswap /dev/sdb2 (copy the generated UUID).',
+            'Add the entry to /etc/fstab with mount point "none" and type "swap".',
+            'Activate all swap entries with swapon -a and verify with swapon -s or free -h.'
+          ],
+          snippet: `mkswap /dev/sdb2\n\n# /etc/fstab entry:\nUUID=a1b2c3d4-...  none  swap  defaults  0 0\n\n# Activate and verify:\nswapon -a\nswapon -s`,
+          rules: 'Never use mkfs.xfs on a swap device—always use mkswap. Always test /etc/fstab with swapon -a before rebooting.'
+        },
+        5: {
+          overview: 'Red Hat Cockpit is a lightweight, built-in web console for RHEL 9. It gives system administrators a clean browser dashboard to monitor CPU/RAM, read systemd logs, manage storage/LVM, configure networking, and even open a live root terminal—all using standard Linux PAM authentication.',
+          arch: [
+            'Socket Activation: Cockpit uses cockpit.socket so it uses zero RAM until someone connects to port 9090.',
+            'Port 9090/tcp: Serves an encrypted HTTPS web interface (using a self-signed cert by default).',
+            'System Integration: Changes made in Cockpit edit real system config files directly (not a separate database).'
+          ],
+          steps: [
+            'Install cockpit if missing: dnf install -y cockpit.',
+            'Enable and start the socket: systemctl enable --now cockpit.socket.',
+            'Allow Cockpit through firewalld: firewall-cmd --add-service=cockpit --permanent && firewall-cmd --reload.'
+          ],
+          snippet: `dnf install -y cockpit\nsystemctl enable --now cockpit.socket\nfirewall-cmd --add-service=cockpit --permanent\nfirewall-cmd --reload`,
+          rules: 'Enable cockpit.socket, NOT cockpit.service! Access it at https://<server-ip>:9090 using any local Linux user account.'
+        },
+        6: {
+          overview: 'Software RAID (Redundant Array of Independent Disks) combines multiple physical disks into a single logical array (/dev/md0) using the Linux mdadm utility. Depending on the RAID level, this gives you higher speed (striping), fault tolerance (mirroring/parity), or both.',
+          arch: [
+            'RAID 0 (Striping): Splits data across 2+ disks for max speed, zero redundancy (1 disk fails = all data lost).',
+            'RAID 1 (Mirroring): Copies identical data to 2+ disks. Survives disk failure with 50% usable capacity.',
+            'RAID 5 (Distributed Parity): Requires at least 3 disks. Survives 1 disk failure while keeping (N-1) capacity.'
+          ],
+          steps: [
+            'Create partitions on disks with type Linux RAID (fd).',
+            'Build the array: mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdb1 /dev/sdc1.',
+            'Save array config so it survives reboot: mdadm --detail --scan >> /etc/mdadm.conf.',
+            'Format /dev/md0, mount it, and add to /etc/fstab.'
+          ],
+          snippet: `mdadm --create /dev/md0 --level=1 --raid-devices=2 /dev/sdb1 /dev/sdc1\nmdadm --detail --scan >> /etc/mdadm.conf\nmkfs.xfs /dev/md0\ncat /proc/mdstat`,
+          rules: 'Always check /proc/mdstat to watch sync progress and verify [UU] (both disks Up). Never forget to save mdadm --detail --scan to /etc/mdadm.conf.'
+        },
+        7: {
+          overview: 'OpenSSH (Secure Shell) provides encrypted remote terminal login and command execution over TCP port 22. Instead of typing passwords—which can be brute-forced—RHEL admins use asymmetric SSH key pairs (a private key kept secret on your laptop, and a public key placed on the server).',
+          arch: [
+            'ssh-keygen: Generates a key pair (~/.ssh/id_ed25519 or id_rsa) and public key (.pub).',
+            'authorized_keys: File on the remote server (~/.ssh/authorized_keys) listing all trusted public keys.',
+            '/etc/ssh/sshd_config: Main daemon config controlling PermitRootLogin, PasswordAuthentication, and Port.'
+          ],
+          steps: [
+            'Generate a key pair on the client: ssh-keygen -t ed25519.',
+            'Copy the public key to the server: ssh-copy-id student@server1.',
+            'Harden /etc/ssh/sshd_config (e.g., PermitRootLogin no) and reload: systemctl reload sshd.'
+          ],
+          snippet: `ssh-keygen -t ed25519\nssh-copy-id student@server1\n\n# If changing SSH Port to 2222 in sshd_config:\nsemanage port -a -t ssh_port_t -p tcp 2222\nfirewall-cmd --add-port=2222/tcp --permanent && firewall-cmd --reload`,
+          rules: 'If you change the SSH port in /etc/ssh/sshd_config, SELinux will block sshd from restarting unless you register the new port with semanage port -a -t ssh_port_t -p tcp <port>.'
+        },
+        8: {
+          overview: 'iSCSI (Internet Small Computer Systems Interface) allows a Linux server to mount raw block storage over a standard TCP/IP network—making a remote disk look like a local /dev/sdb hard drive. The storage server is called the iSCSI Target, and your RHEL machine connecting to it is the iSCSI Initiator.',
+          arch: [
+            'Target: Storage server sharing a LUN (Logical Unit) over TCP port 3260, identified by an IQN (iSCSI Qualified Name).',
+            'Initiator: Client machine running iscsid and configured in /etc/iscsi/initiatorname.iscsi.',
+            'Discovery & Login: Two-step process—first discover available targets (-m discovery), then log in (-m node -l).'
+          ],
+          steps: [
+            'Install iscsi-initiator-utils and set your initiator IQN in /etc/iscsi/initiatorname.iscsi.',
+            'Discover targets: iscsiadm -m discovery -t st -p 192.168.10.50.',
+            'Log in to the target: iscsiadm -m node -T <iqn> -p 192.168.10.50 -l.',
+            'Partition/format the new disk and mount in /etc/fstab using the _netdev option.'
+          ],
+          snippet: `iscsiadm -m discovery -t st -p 192.168.10.50\niscsiadm -m node -T iqn.2026-01.local.lab:target1 -p 192.168.10.50 -l\n\n# /etc/fstab (MUST include _netdev!):\nUUID=xxxx  /mnt/iscsi  xfs  _netdev  0 0`,
+          rules: 'ALWAYS add _netdev in /etc/fstab for iSCSI mounts! Without _netdev, RHEL tries to mount the network disk before the network card is up, causing boot to drop into emergency mode.'
+        },
+        9: {
+          overview: 'RHEL 9 uses Apache HTTP Server (httpd) to serve websites and web applications over port 80 (HTTP) and port 443 (HTTPS). Using Virtual Hosts, a single Apache server can host multiple websites on one IP address by inspecting the domain name requested by the browser.',
+          arch: [
+            'Main Config: /etc/httpd/conf/httpd.conf (global settings) and /etc/httpd/conf.d/*.conf (virtual hosts).',
+            'Default DocumentRoot: /var/www/html where Apache expects website HTML files.',
+            'SELinux Context: Apache is strictly confined by SELinux and can only read files labeled httpd_sys_content_t.'
+          ],
+          steps: [
+            'Install Apache: dnf install -y httpd.',
+            'Create a VirtualHost config in /etc/httpd/conf.d/site.conf with ServerName and DocumentRoot.',
+            'If using a custom folder (e.g., /srv/web), label it for SELinux: semanage fcontext -a -t httpd_sys_content_t "/srv/web(/.*)?" && restorecon -Rv /srv/web.',
+            'Enable httpd and open http/https in firewalld.'
+          ],
+          snippet: `<VirtualHost *:80>\n  ServerName web1.lab.local\n  DocumentRoot /srv/web\n</VirtualHost>\n\n# SELinux + Firewall:\nsemanage fcontext -a -t httpd_sys_content_t "/srv/web(/.*)?"\nrestorecon -Rv /srv/web\nfirewall-cmd --add-service=http --permanent && firewall-cmd --reload`,
+          rules: 'Always test Apache syntax with apachectl configtest before restarting. If you get a 403 Forbidden error, 90% of the time it is a missing SELinux context (httpd_sys_content_t).'
+        },
+        10: {
+          overview: 'vsftpd (Very Secure FTP Daemon) is RHEL’s default FTP server for transferring files over TCP port 21. It supports both authenticated local Linux users and anonymous public read-only downloads from /var/ftp/pub.',
+          arch: [
+            'Control Port (21/tcp): Used for login and FTP commands.',
+            'Passive Data Ports: Ephemeral ports used for actual file transfers; handled by firewalld service "ftp".',
+            '/etc/vsftpd/vsftpd.conf: Main config controlling anonymous_enable, local_enable, and write_enable.'
+          ],
+          steps: [
+            'Install vsftpd: dnf install -y vsftpd.',
+            'Edit /etc/vsftpd/vsftpd.conf (set anonymous_enable=YES or local_enable=YES).',
+            'Enable SELinux boolean if local users need upload/home access: setsebool -P ftpd_full_access on.',
+            'Start vsftpd and open firewalld service=ftp.'
+          ],
+          snippet: `dnf install -y vsftpd\nsetsebool -P ftpd_full_access on\nsystemctl enable --now vsftpd\nfirewall-cmd --add-service=ftp --permanent && firewall-cmd --reload`,
+          rules: 'FTP sends passwords in plain text! Use it only for internal/public read-only mirrors, or pair it with TLS/SFTP. Always check SELinux booleans with getsebool -a | grep ftpd.'
+        },
+        11: {
+          overview: 'SFTP (SSH File Transfer Protocol) provides fully encrypted file transfers over TCP port 22. Because it runs as a built-in subsystem of the SSH daemon (sshd), you do not need to install a separate FTP server or open extra firewall ports.',
+          arch: [
+            'Subsystem sftp: Enabled by default in /etc/ssh/sshd_config using internal-sftp.',
+            'ChrootDirectory: Locks SFTP users inside a specific directory so they cannot browse the rest of the filesystem.',
+            'Interactive Commands: Supports ls, cd, put (upload), get (download), and mget/mput.'
+          ],
+          steps: [
+            'Connect from client: sftp student@server1.',
+            'To restrict a group to a jail, add a Match Group block in /etc/ssh/sshd_config with ChrootDirectory /sftp/%u and ForceCommand internal-sftp.',
+            'Ensure the chroot directory is owned by root:root with 755 permissions.'
+          ],
+          snippet: `# /etc/ssh/sshd_config chroot example:\nMatch Group sftpusers\n  ChrootDirectory /sftp/%u\n  ForceCommand internal-sftp\n  AllowTcpForwarding no`,
+          rules: 'STRICT CHROOT RULE: Every directory in the ChrootDirectory path MUST be owned by root and NOT writable by group or others (chmod 755). Create a writable subfolder inside it for uploads.'
+        },
+        12: {
+          overview: 'NFS (Network File System) lets a RHEL server share directories over the network so other Linux clients can mount and use them as if they were local folders. RHEL 9 uses NFSv4.2 by default over TCP port 2049, eliminating many legacy port-mapping headaches.',
+          arch: [
+            '/etc/exports: Lists each shared directory, allowed client IPs/subnets, and options like (rw,sync,no_root_squash).',
+            'nfs-server.service: The systemd service running on the NFS server.',
+            'Firewall Services: Server must allow nfs, mountd, and rpc-bind in firewalld.'
+          ],
+          steps: [
+            'Install nfs-utils on both server and client: dnf install -y nfs-utils.',
+            'Add the share to /etc/exports: /srv/nfs 192.168.10.0/24(rw,sync).',
+            'Apply exports with exportfs -arv and enable nfs-server.',
+            'On client, test with showmount -e server1 and mount via /etc/fstab (type nfs, option _netdev).'
+          ],
+          snippet: `# Server /etc/exports:\n/srv/nfs  192.168.10.0/24(rw,sync)\n\n# Apply & firewall:\nexportfs -arv\nfirewall-cmd --add-service={nfs,mountd,rpc-bind} --permanent && firewall-cmd --reload`,
+          rules: 'By default, root_squash maps the client’s root user to nobody for security. Check both directory permissions (chmod) AND export options if clients get Permission Denied.'
+        },
+        13: {
+          overview: 'AutoFS automatically mounts remote NFS or Samba shares ONLY when a user tries to access them, and automatically unmounts them after an idle timeout (default 300 seconds). This saves network bandwidth and prevents a dead NFS server from hanging your machine during boot.',
+          arch: [
+            '/etc/auto.master: Master map linking a base directory (e.g., /shares) to a secondary map file (e.g., /etc/auto.shares).',
+            'Direct vs Indirect Maps: Indirect maps mount subpaths under a parent folder; Direct maps (/-) mount exact full paths.',
+            'Wildcard Mapping (* &): Automatically mounts user home directories with * -rw server1:/home/&.'
+          ],
+          steps: [
+            'Install autofs: dnf install -y autofs.',
+            'Add a drop-in file /etc/auto.master.d/lab.autofs pointing /shares to /etc/auto.lab.',
+            'Define the mount in /etc/auto.lab: docs -rw,sync server1:/srv/nfs.',
+            'Start autofs: systemctl enable --now autofs.'
+          ],
+          snippet: `# /etc/auto.master.d/lab.autofs\n/shares  /etc/auto.lab\n\n# /etc/auto.lab\ndocs  -rw,sync  server1:/srv/nfs\n\n# Enable:\nsystemctl enable --now autofs`,
+          rules: 'Do NOT manually mkdir the sub-directory (/shares/docs) for an indirect map—autofs creates and manages it dynamically when you cd /shares/docs.'
+        },
+        14: {
+          overview: 'Samba implements the SMB/CIFS protocol so RHEL 9 servers can share files and printers seamlessly with Windows, macOS, and Linux clients. Unlike NFS (which trusts Linux UIDs), Samba maintains its own encrypted user password database.',
+          arch: [
+            'smb.service: Main SMB daemon listening on TCP port 445.',
+            '/etc/samba/smb.conf: Configuration file defining [global] settings and [share] blocks.',
+            'smbpasswd -a <user>: Registers an existing Linux user into Samba’s password database.'
+          ],
+          steps: [
+            'Install samba and samba-client: dnf install -y samba samba-client.',
+            'Configure the share in /etc/samba/smb.conf and verify syntax with testparm.',
+            'Label the shared folder for SELinux: semanage fcontext -a -t samba_share_t "/srv/smb(/.*)?" && restorecon -Rv /srv/smb.',
+            'Create Samba user (smbpasswd -a student), open firewalld service=samba, and start smb.'
+          ],
+          snippet: `# /etc/samba/smb.conf\n[teamshare]\n  path = /srv/smb\n  valid users = student\n  writable = yes\n\n# Verify & test:\ntestparm\nsmbpasswd -a student\nsmbclient //server1/teamshare -U student`,
+          rules: 'A user must exist in BOTH Linux (/etc/passwd) AND Samba (smbpasswd -a) to log in. Always run testparm to catch typos before restarting smb.'
+        },
+        15: {
+          overview: 'In RHEL, Migration covers moving workloads, storage, or major OS versions (such as RHEL 8 to RHEL 9) safely without losing data. Red Hat provides Leapp for in-place OS upgrades, LVM pvmove for live disk-to-disk storage migration, and rsync for file-level server migrations.',
+          arch: [
+            'Leapp Framework: Automated tool that checks hardware, packages, and kernel modules before upgrading RHEL.',
+            '/var/log/leapp/leapp-report.txt: Detailed risk report highlighting "Inhibitors" that must be fixed before upgrading.',
+            'LVM pvmove: Migrates live Logical Volume extents from an old physical disk to a new disk with zero downtime.'
+          ],
+          steps: [
+            'Take a full VM snapshot or backup before any migration.',
+            'Run leapp preupgrade to generate /var/log/leapp/leapp-report.txt.',
+            'Resolve any Inhibitor items (e.g., PermitRootLogin or unsupported drivers).',
+            'Run leapp upgrade and reboot into the upgrade initramfs.'
+          ],
+          snippet: `# OS In-place Migration:\nleapp preupgrade\nleapp upgrade\n\n# Live Storage Migration (LVM):\nvgextend vg_data /dev/sdc1\npvmove /dev/sdb1 /dev/sdc1\nvgreduce vg_data /dev/sdb1`,
+          rules: 'Never run leapp upgrade without resolving all Inhibitor findings in leapp-report.txt first, and always verify backups.'
+        },
+        16: {
+          overview: 'Patching keeps RHEL 9 secure and compliant by applying bug fixes, CVEs (security errata), and kernel updates. Instead of blindly upgrading everything, RHEL lets you filter updates by security severity or automate nightly patching using dnf-automatic.',
+          arch: [
+            'Security Errata (RHSA): Red Hat Security Advisories tagged to specific CVEs.',
+            'dnf-automatic: Systemd timer-driven tool (/etc/dnf/automatic.conf) that downloads and applies patches automatically.',
+            'Kernel Patching: New kernels install alongside the old one; a reboot (or kpatch live-patching) activates the new kernel.'
+          ],
+          steps: [
+            'Inspect pending security patches: dnf updateinfo list security.',
+            'Apply only security updates: dnf update --security -y.',
+            'For automation, edit /etc/dnf/automatic.conf (apply_updates = yes) and run systemctl enable --now dnf-automatic.timer.'
+          ],
+          snippet: `dnf updateinfo list security\ndnf update --security -y\n\n# Automated patching:\nsystemctl enable --now dnf-automatic.timer\nuname -r  # Verify active kernel`,
+          rules: 'Remember that updating the kernel package does NOT update the running kernel in RAM—you must reboot (or use kpatch) and check uname -r.'
+        },
+        17: {
+          overview: 'System Monitoring lets you spot CPU bottlenecks, memory exhaustion, full disks, and failing services before users complain. RHEL 9 combines live CLI tools (top, free, df, ss) with structured systemd logs (journalctl) and historical metrics (sar / Performance Co-Pilot).',
+          arch: [
+            'journalctl: Queries binary systemd logs; filter by unit (-u), priority (-p err), or time (--since).',
+            'ss -tulnp: Modern replacement for netstat showing listening TCP/UDP sockets and owning PIDs.',
+            'top / vmstat / iostat: Real-time CPU load, memory swap activity, and disk I/O wait percentages.'
+          ],
+          steps: [
+            'Check failed systemd units: systemctl --failed.',
+            'Inspect service logs: journalctl -xeu httpd.',
+            'Check disk usage (df -hT), RAM (free -h), and listening ports (ss -tulnp).'
+          ],
+          snippet: `journalctl -u sshd --since "1 hour ago"\nss -tulnp\nfree -h\ndf -hT\ntop -b -n 1 | head -n 15`,
+          rules: 'To make journalctl logs survive reboots in RHEL 9, ensure /var/log/journal exists or set Storage=persistent in /etc/systemd/journald.conf.'
+        },
+        18: {
+          overview: 'High Availability (HA) Clustering ensures critical services (like databases, web servers, or virtual IPs) stay online automatically even if a physical server crashes. RHEL High Availability uses Corosync for node communication/quorum and Pacemaker to start, stop, and move resources across nodes.',
+          arch: [
+            'Corosync: Cluster messaging layer that tracks which nodes are alive and calculates Quorum (majority vote).',
+            'Pacemaker: The cluster brain that decides where resources (VIP, filesystem, httpd) should run.',
+            'pcs / pcsd: Unified CLI and daemon used to configure and manage the cluster.',
+            'STONITH (Fencing): "Shoot The Other Node In The Head"—powers off an unresponsive node so two nodes never write to shared storage at once (prevents Split-Brain).'
+          ],
+          steps: [
+            'Install pcs, pacemaker, and fence-agents-all on all nodes; enable pcsd.',
+            'Authenticate nodes: pcs host auth node1 node2 -u hacluster.',
+            'Create and start cluster: pcs cluster setup rhel_ha node1 node2 --start --enable.',
+            'Add a resource (e.g., Floating IP): pcs resource create VirtualIP ocf:heartbeat:IPaddr2 ip=192.168.10.100 cidr_netmask=24.'
+          ],
+          snippet: `pcs host auth node1 node2 -u hacluster\npcs cluster setup rhel_ha node1 node2 --start --enable\npcs status\npcs resource create WebIP ocf:heartbeat:IPaddr2 ip=192.168.10.100 cidr_netmask=24`,
+          rules: 'NEVER disable STONITH (fencing) in a real production cluster! Without fencing, a network hiccup causes a Split-Brain scenario that corrupts shared disks.'
+        }
+      };
+
+      const theoryList = document.getElementById('theory-chapter-list');
+      let currentTheoryId = 1;
+
+      function loadTheory(id) {
+        currentTheoryId = Number(id);
+        const ch = chapters.find((c) => c.id === currentTheoryId);
+        const doc = theoryDocs[currentTheoryId];
+
+        document.getElementById('th-cat-badge').textContent = ch.cat;
+        document.getElementById('th-title').textContent = `${ch.id}. ${ch.name}`;
+        document.getElementById('th-overview').textContent = doc.overview;
+        document.getElementById('th-snippet').textContent = doc.snippet;
+        document.getElementById('th-rules').textContent = doc.rules;
+
+        const archEl = document.getElementById('th-architecture');
+        archEl.innerHTML = '';
+        doc.arch.forEach((item) => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          archEl.appendChild(li);
+        });
+
+        const stepsEl = document.getElementById('th-steps');
+        stepsEl.innerHTML = '';
+        doc.steps.forEach((item) => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          stepsEl.appendChild(li);
+        });
+
+        theoryList.innerHTML = '';
+        chapters.forEach((item) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          const active = item.id === currentTheoryId;
+          b.className = active
+            ? 'w-full text-left px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-body text-label-lg'
+            : 'w-full text-left px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-light-surface-container-low font-body text-body-md';
+          b.textContent = `${item.id}. ${item.name}`;
+          b.addEventListener('click', () => loadTheory(item.id));
+          theoryList.appendChild(b);
+        });
+      }
+
+      document.getElementById('th-prev-btn').addEventListener('click', () => {
+        loadTheory(currentTheoryId <= 1 ? chapters.length : currentTheoryId - 1);
+      });
+      document.getElementById('th-next-btn').addEventListener('click', () => {
+        loadTheory(currentTheoryId >= chapters.length ? 1 : currentTheoryId + 1);
+      });
+      document.getElementById('th-to-cli').addEventListener('click', () => {
+        loadCliChapter(currentTheoryId);
+        showView('terminal');
+      });
+      document.getElementById('th-to-test').addEventListener('click', () => {
+        loadTestQuestion(currentTheoryId - 1);
+        showView('test');
+      });
+
+      // Init
+      updateStats();
+      renderChapters();
+      loadTheory(1);
+      loadCliChapter(1);
+      loadTestQuestion(0);
+      loadMindmap(1);
+    })();
+  </script>
+
+
+</body></html>
